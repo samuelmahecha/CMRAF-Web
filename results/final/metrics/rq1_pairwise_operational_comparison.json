@@ -1,0 +1,26 @@
+[
+  {
+    "scanner_a": "prowler",
+    "scanner_b": "scoutsuite",
+    "both_detected": 9,
+    "only_a_detected": 5,
+    "only_b_detected": 0,
+    "neither_detected": 3
+  },
+  {
+    "scanner_a": "prowler",
+    "scanner_b": "securityhub",
+    "both_detected": 5,
+    "only_a_detected": 9,
+    "only_b_detected": 1,
+    "neither_detected": 2
+  },
+  {
+    "scanner_a": "scoutsuite",
+    "scanner_b": "securityhub",
+    "both_detected": 3,
+    "only_a_detected": 6,
+    "only_b_detected": 3,
+    "neither_detected": 5
+  }
+]

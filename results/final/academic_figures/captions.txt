@@ -1,0 +1,53 @@
+F01_observation_distribution
+Distribution of planned observations by classification and safety restriction status.
+
+F02_scanner_performance
+Conditional accuracy among classified observations compared with operational detection coverage among all live insecure observations.
+
+F03_confusion_matrices
+Confusion matrices restricted to classified observations; unclassified observations are excluded, not treated as false negatives.
+
+F04_service_detection
+Operational detection coverage by service and scanner.
+
+F05_scenario_detection_heatmap
+Scenario-level valid detection outcomes, with static-only scenarios distinguished from live cases without valid detection.
+
+F06_unclassified_reasons
+Reasons for unclassified live observations; these are not equivalent to false negatives.
+
+F07_combined_coverage
+Scenario-level detection coverage for individual scanners and their combined union.
+
+F08_risk_matrix
+Predefined likelihood–impact matrix for all 20 scenarios, including static-only cases; scores are ordinal production-context assessments.
+
+F09_scenario_risk_ranking
+Risk ranking across all 20 scenarios; hatched bars denote static-only assessment.
+
+F10_risk_weighted_coverage
+Risk-weighted detection coverage and uncovered weight under the baseline likelihood–impact model.
+
+F11_service_risk_coverage
+Service-level risk-weighted detection coverage for individual and combined scanners.
+
+F12_critical_detection
+Detection coverage among the three live critical-risk scenarios; static-only cases excluded.
+
+F13_risk_sensitivity
+Sensitivity of detection coverage to five risk-weighting specifications.
+
+F14_portfolio_comparison
+Risk-weighted coverage across all seven non-empty scanner portfolios.
+
+D01_research_methodology
+Research workflow from public evidence and scenario design to controlled evaluation and analytical outputs.
+
+D02_system_architecture
+Logical CMRAF architecture showing AWS evidence acquisition and analytical components. Analysis can be reproduced offline; static fixtures enter the evidence pipeline separately.
+
+D03_observation_flow
+Accounting of planned, live, classified, unclassified and safety-restricted observations. Repetitions are not necessarily independent measurements.
+
+D04_evidence_validation
+Evidence validation workflow for live observations; non-classifiable findings remain explicit and static-only cases are assessed separately.

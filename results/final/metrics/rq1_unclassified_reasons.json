@@ -1,0 +1,42 @@
+[
+  {
+    "scanner": "prowler",
+    "status": "NO_EQUIVALENT_CHECK_CONFIRMED",
+    "count": 18
+  },
+  {
+    "scanner": "scoutsuite",
+    "status": "NOT_EVALUATED_OUTSIDE_INVENTORY",
+    "count": 24
+  },
+  {
+    "scanner": "scoutsuite",
+    "status": "UNSUPPORTED",
+    "count": 24
+  },
+  {
+    "scanner": "securityhub",
+    "status": "NOT_ENABLED_IN_CURRENT_STANDARD",
+    "count": 18
+  },
+  {
+    "scanner": "securityhub",
+    "status": "NOT_EVALUATED",
+    "count": 9
+  },
+  {
+    "scanner": "securityhub",
+    "status": "NO_EQUIVALENT_CHECK_CONFIRMED",
+    "count": 12
+  },
+  {
+    "scanner": "securityhub",
+    "status": "STALE",
+    "count": 18
+  },
+  {
+    "scanner": "securityhub",
+    "status": "WARNING",
+    "count": 9
+  }
+]

@@ -1,0 +1,214 @@
+[
+  {
+    "scanner": "prowler",
+    "service": "IAM",
+    "scenarios": 6,
+    "detected_scenarios": 3,
+    "total_risk_weight": 78,
+    "detected_risk_weight": 35,
+    "uncovered_risk_weight": 43,
+    "risk_weighted_detection_coverage": 0.44871794871794873,
+    "uncovered_risk_weight_fraction": 0.5512820512820513,
+    "critical_scenarios": 1,
+    "critical_detected": 1,
+    "critical_detection_coverage": 1.0,
+    "uncovered_scenarios": [
+      "IAM-02",
+      "IAM-03",
+      "IAM-04"
+    ]
+  },
+  {
+    "scanner": "prowler",
+    "service": "S3",
+    "scenarios": 5,
+    "detected_scenarios": 5,
+    "total_risk_weight": 48,
+    "detected_risk_weight": 48,
+    "uncovered_risk_weight": 0,
+    "risk_weighted_detection_coverage": 1.0,
+    "uncovered_risk_weight_fraction": 0.0,
+    "critical_scenarios": 0,
+    "critical_detected": 0,
+    "critical_detection_coverage": null,
+    "uncovered_scenarios": []
+  },
+  {
+    "scanner": "prowler",
+    "service": "VPC",
+    "scenarios": 6,
+    "detected_scenarios": 6,
+    "total_risk_weight": 95,
+    "detected_risk_weight": 95,
+    "uncovered_risk_weight": 0,
+    "risk_weighted_detection_coverage": 1.0,
+    "uncovered_risk_weight_fraction": 0.0,
+    "critical_scenarios": 2,
+    "critical_detected": 2,
+    "critical_detection_coverage": 1.0,
+    "uncovered_scenarios": []
+  },
+  {
+    "scanner": "scoutsuite",
+    "service": "IAM",
+    "scenarios": 6,
+    "detected_scenarios": 1,
+    "total_risk_weight": 78,
+    "detected_risk_weight": 9,
+    "uncovered_risk_weight": 69,
+    "risk_weighted_detection_coverage": 0.11538461538461539,
+    "uncovered_risk_weight_fraction": 0.8846153846153846,
+    "critical_scenarios": 1,
+    "critical_detected": 0,
+    "critical_detection_coverage": 0.0,
+    "uncovered_scenarios": [
+      "IAM-01",
+      "IAM-02",
+      "IAM-03",
+      "IAM-04",
+      "IAM-07"
+    ]
+  },
+  {
+    "scanner": "scoutsuite",
+    "service": "S3",
+    "scenarios": 5,
+    "detected_scenarios": 3,
+    "total_risk_weight": 48,
+    "detected_risk_weight": 30,
+    "uncovered_risk_weight": 18,
+    "risk_weighted_detection_coverage": 0.625,
+    "uncovered_risk_weight_fraction": 0.375,
+    "critical_scenarios": 0,
+    "critical_detected": 0,
+    "critical_detection_coverage": null,
+    "uncovered_scenarios": [
+      "S3-01",
+      "S3-06"
+    ]
+  },
+  {
+    "scanner": "scoutsuite",
+    "service": "VPC",
+    "scenarios": 6,
+    "detected_scenarios": 5,
+    "total_risk_weight": 95,
+    "detected_risk_weight": 86,
+    "uncovered_risk_weight": 9,
+    "risk_weighted_detection_coverage": 0.9052631578947369,
+    "uncovered_risk_weight_fraction": 0.09473684210526316,
+    "critical_scenarios": 2,
+    "critical_detected": 2,
+    "critical_detection_coverage": 1.0,
+    "uncovered_scenarios": [
+      "VPC-06"
+    ]
+  },
+  {
+    "scanner": "securityhub",
+    "service": "IAM",
+    "scenarios": 6,
+    "detected_scenarios": 2,
+    "total_risk_weight": 78,
+    "detected_risk_weight": 36,
+    "uncovered_risk_weight": 42,
+    "risk_weighted_detection_coverage": 0.46153846153846156,
+    "uncovered_risk_weight_fraction": 0.5384615384615384,
+    "critical_scenarios": 1,
+    "critical_detected": 1,
+    "critical_detection_coverage": 1.0,
+    "uncovered_scenarios": [
+      "IAM-03",
+      "IAM-04",
+      "IAM-06",
+      "IAM-07"
+    ]
+  },
+  {
+    "scanner": "securityhub",
+    "service": "S3",
+    "scenarios": 5,
+    "detected_scenarios": 3,
+    "total_risk_weight": 48,
+    "detected_risk_weight": 27,
+    "uncovered_risk_weight": 21,
+    "risk_weighted_detection_coverage": 0.5625,
+    "uncovered_risk_weight_fraction": 0.4375,
+    "critical_scenarios": 0,
+    "critical_detected": 0,
+    "critical_detection_coverage": null,
+    "uncovered_scenarios": [
+      "S3-01",
+      "S3-05"
+    ]
+  },
+  {
+    "scanner": "securityhub",
+    "service": "VPC",
+    "scenarios": 6,
+    "detected_scenarios": 1,
+    "total_risk_weight": 95,
+    "detected_risk_weight": 20,
+    "uncovered_risk_weight": 75,
+    "risk_weighted_detection_coverage": 0.21052631578947367,
+    "uncovered_risk_weight_fraction": 0.7894736842105263,
+    "critical_scenarios": 2,
+    "critical_detected": 1,
+    "critical_detection_coverage": 0.5,
+    "uncovered_scenarios": [
+      "VPC-01",
+      "VPC-02",
+      "VPC-03",
+      "VPC-04",
+      "VPC-06"
+    ]
+  },
+  {
+    "scanner": "combined",
+    "service": "IAM",
+    "scenarios": 6,
+    "detected_scenarios": 4,
+    "total_risk_weight": 78,
+    "detected_risk_weight": 51,
+    "uncovered_risk_weight": 27,
+    "risk_weighted_detection_coverage": 0.6538461538461539,
+    "uncovered_risk_weight_fraction": 0.34615384615384615,
+    "critical_scenarios": 1,
+    "critical_detected": 1,
+    "critical_detection_coverage": 1.0,
+    "uncovered_scenarios": [
+      "IAM-03",
+      "IAM-04"
+    ]
+  },
+  {
+    "scanner": "combined",
+    "service": "S3",
+    "scenarios": 5,
+    "detected_scenarios": 5,
+    "total_risk_weight": 48,
+    "detected_risk_weight": 48,
+    "uncovered_risk_weight": 0,
+    "risk_weighted_detection_coverage": 1.0,
+    "uncovered_risk_weight_fraction": 0.0,
+    "critical_scenarios": 0,
+    "critical_detected": 0,
+    "critical_detection_coverage": null,
+    "uncovered_scenarios": []
+  },
+  {
+    "scanner": "combined",
+    "service": "VPC",
+    "scenarios": 6,
+    "detected_scenarios": 6,
+    "total_risk_weight": 95,
+    "detected_risk_weight": 95,
+    "uncovered_risk_weight": 0,
+    "risk_weighted_detection_coverage": 1.0,
+    "uncovered_risk_weight_fraction": 0.0,
+    "critical_scenarios": 2,
+    "critical_detected": 2,
+    "critical_detection_coverage": 1.0,
+    "uncovered_scenarios": []
+  }
+]

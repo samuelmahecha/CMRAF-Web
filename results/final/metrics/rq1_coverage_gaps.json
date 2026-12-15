@@ -1,0 +1,141 @@
+{
+  "live_observations": 306,
+  "unclassified_observations": 132,
+  "unclassified_reasons": {
+    "NOT_EVALUATED_OUTSIDE_INVENTORY": 24,
+    "NO_EQUIVALENT_CHECK_CONFIRMED": 30,
+    "STALE": 18,
+    "UNSUPPORTED": 24,
+    "NOT_ENABLED_IN_CURRENT_STANDARD": 18,
+    "WARNING": 9,
+    "NOT_EVALUATED": 9
+  },
+  "combined_detected_scenarios": 15,
+  "live_scenarios": 17,
+  "combined_operational_coverage": 0.8823529411764706,
+  "scenarios_without_valid_detection": [
+    "IAM-03",
+    "IAM-04"
+  ],
+  "scenario_matrix": [
+    {
+      "scenario_id": "IAM-01",
+      "prowler": 1,
+      "scoutsuite": 0,
+      "securityhub": 1,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "IAM-02",
+      "prowler": 0,
+      "scoutsuite": 0,
+      "securityhub": 1,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "IAM-03",
+      "prowler": 0,
+      "scoutsuite": 0,
+      "securityhub": 0,
+      "combined_detection": 0
+    },
+    {
+      "scenario_id": "IAM-04",
+      "prowler": 0,
+      "scoutsuite": 0,
+      "securityhub": 0,
+      "combined_detection": 0
+    },
+    {
+      "scenario_id": "IAM-06",
+      "prowler": 1,
+      "scoutsuite": 1,
+      "securityhub": 0,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "IAM-07",
+      "prowler": 1,
+      "scoutsuite": 0,
+      "securityhub": 0,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "S3-01",
+      "prowler": 1,
+      "scoutsuite": 0,
+      "securityhub": 0,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "S3-04",
+      "prowler": 1,
+      "scoutsuite": 1,
+      "securityhub": 1,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "S3-05",
+      "prowler": 1,
+      "scoutsuite": 1,
+      "securityhub": 0,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "S3-06",
+      "prowler": 1,
+      "scoutsuite": 0,
+      "securityhub": 1,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "S3-07",
+      "prowler": 1,
+      "scoutsuite": 1,
+      "securityhub": 1,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "VPC-01",
+      "prowler": 1,
+      "scoutsuite": 1,
+      "securityhub": 0,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "VPC-02",
+      "prowler": 1,
+      "scoutsuite": 1,
+      "securityhub": 0,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "VPC-03",
+      "prowler": 1,
+      "scoutsuite": 1,
+      "securityhub": 0,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "VPC-04",
+      "prowler": 1,
+      "scoutsuite": 1,
+      "securityhub": 0,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "VPC-05",
+      "prowler": 1,
+      "scoutsuite": 1,
+      "securityhub": 1,
+      "combined_detection": 1
+    },
+    {
+      "scenario_id": "VPC-06",
+      "prowler": 1,
+      "scoutsuite": 0,
+      "securityhub": 0,
+      "combined_detection": 1
+    }
+  ]
+}

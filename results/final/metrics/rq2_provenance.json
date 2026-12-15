@@ -1,0 +1,12 @@
+{
+  "risk_model_sha256": "1639de236a4336258aa0d53dee4fbe450e17f58abe6ad07aa42a3ea4f9405e7f",
+  "detection_matrix_sha256": "3924983cdd12ac9ce0bd655df4c5d7005fcf5ab5e6aab92415a23adf871a6eec",
+  "observation_dataset_sha256": "fe5fdf47b9da949dc65ce7df6dd70b5e6009854df51e09b59dcbd488286a4d46",
+  "risk_weight_total": 286,
+  "risk_weight_live": 221,
+  "risk_weight_static_only": 65,
+  "risk_context": "Hypothetical production environment",
+  "weight_interpretation": "Ordinal researcher-assigned prioritisation",
+  "static_assessments_counted_as_scanner_detections": false,
+  "detection_implies_risk_mitigation": false
+}

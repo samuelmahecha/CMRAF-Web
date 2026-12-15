@@ -1,0 +1,38 @@
+[
+  {
+    "scanner": "prowler",
+    "scenarios": 15,
+    "detected_scenarios": 12,
+    "operational_coverage": 0.8,
+    "detected_risk_weight": 138,
+    "total_risk_weight": 181,
+    "risk_weighted_coverage": 0.7624309392265194
+  },
+  {
+    "scanner": "scoutsuite",
+    "scenarios": 15,
+    "detected_scenarios": 8,
+    "operational_coverage": 0.5333333333333333,
+    "detected_risk_weight": 105,
+    "total_risk_weight": 181,
+    "risk_weighted_coverage": 0.580110497237569
+  },
+  {
+    "scanner": "securityhub",
+    "scenarios": 15,
+    "detected_scenarios": 4,
+    "operational_coverage": 0.26666666666666666,
+    "detected_risk_weight": 43,
+    "total_risk_weight": 181,
+    "risk_weighted_coverage": 0.23756906077348067
+  },
+  {
+    "scanner": "combined_detection",
+    "scenarios": 15,
+    "detected_scenarios": 13,
+    "operational_coverage": 0.8666666666666667,
+    "detected_risk_weight": 154,
+    "total_risk_weight": 181,
+    "risk_weighted_coverage": 0.850828729281768
+  }
+]

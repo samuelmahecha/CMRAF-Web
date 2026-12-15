@@ -1,0 +1,345 @@
+{
+  "source_hashes": {
+    "rq1_common_classifiable_subset.csv": "ce7a293c0d856b8fdb2d0620b31ecfad6f279c64c0124b48dfbc0e5174336f54",
+    "rq1_detection_matrix.csv": "e7773b3f05964f63bc84d4500d01c770f734418a79cccd0130a80246555662f8",
+    "rq1_overall_metrics.csv": "eeefd216eabef966cf7fbfa2a50cc5bf034d5f8332a7a4a5a8c7a026298fd766",
+    "rq1_pairwise_operational_comparison.csv": "18ea1edfe921120926bd35dc0679f025ebb5c54d93155ba7f316339d70162fb2",
+    "rq1_scenario_metrics.csv": "41ea1bb4eb125ee9401214eca56f5dbdf560e7313f19b9bbac0404230c84d68a",
+    "rq1_scenario_state_aggregation.csv": "483693abd699e52014515f8ddbde97c550fbd8d39d0b198b3ffc5153f1b1622f",
+    "rq1_service_metrics.csv": "ed07e03383c600532360b95bbde441ea28d43900c52dc686f242d383ae2806a2",
+    "rq1_unclassified_reasons.csv": "89037123881edf51dcfc46c71633c1461d7fc18fa3e796aa02bd091bf864fbc2",
+    "rq2_overall_metrics.csv": "7389701d1d5c36cd82703c6c5eed9791d381d4c1c884c01594ecbefa0e4365e6",
+    "rq2_scanner_portfolios.csv": "77086069ef3986da9ec52d96680efa429d0b89b1925d4fb266e9335dfd531275",
+    "rq2_scenario_risk_results.csv": "2ae6d4c5382d1a1cb00034ab3a3ee7db9b3893ad312137a91ec0f0ea6ae4b4ca",
+    "rq2_scope_sensitivity.csv": "01464e876043a1de6e2f8cb56d2fa2b25be12d1719f948c353b07ed5b42191be",
+    "rq2_service_metrics.csv": "766040b411585ff19dcbac051033e0873fb06b5525026d15cfe40c45d4d4e35d",
+    "rq2_severity_metrics.csv": "7b6a1c6780717d388bbfe5691f6ad8b51fbd798788ffd4060d177c7888fb8d6e",
+    "rq2_weighting_sensitivity.csv": "c5091728a7714db00ded16341c85e6b34052403bdf5842bd1024885ffb4747a6"
+  },
+  "figures": [
+    {
+      "figure": "F01_observation_distribution",
+      "caption": "Distribution of planned observations by classification and safety restriction status.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F01_observation_distribution.svg",
+          "sha256": "117062fe4186bbf7010f5610e958cc9551ba47ce4649842a241cbd82cda22f31"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F01_observation_distribution.png",
+          "sha256": "6caa72c35318061f508054e7a4cde0f0c5feefc64685286c0a17cdd81f55bc97"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F01_observation_distribution.pdf",
+          "sha256": "925bacf7d13f499404004b357d69a5d1dcb25764d7ff4b4b118360ff7151659d"
+        }
+      ]
+    },
+    {
+      "figure": "F02_scanner_performance",
+      "caption": "Conditional accuracy among classified observations compared with operational detection coverage among all live insecure observations.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F02_scanner_performance.svg",
+          "sha256": "55deff54fd3833fc4ab2b38a57429ab9576960b2d0d7d20be11438fe14213fe9"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F02_scanner_performance.png",
+          "sha256": "8ca888affa72e058aadbb2b362299d13d0dd152fde273b86602d5c1765c30a09"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F02_scanner_performance.pdf",
+          "sha256": "8ce3a9ca32d317bf62c95000f2fbce7422c00123ed900e5312fa72a34f71ead1"
+        }
+      ]
+    },
+    {
+      "figure": "F03_confusion_matrices",
+      "caption": "Confusion matrices restricted to classified observations; unclassified observations are excluded, not treated as false negatives.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F03_confusion_matrices.svg",
+          "sha256": "8157ff5b5405b53c860a1b31dfb087c6776c39207cd73d72e42aa3a1acef1d7a"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F03_confusion_matrices.png",
+          "sha256": "aa943a59d38fa3614cc3e6c5c93ff49341d5f478b272457d7e7becffbf21e080"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F03_confusion_matrices.pdf",
+          "sha256": "a8ab5b195eba9633e23d4316210223d1f191e947f41f565fd9ab64f932f72179"
+        }
+      ]
+    },
+    {
+      "figure": "F04_service_detection",
+      "caption": "Operational detection coverage by service and scanner.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F04_service_detection.svg",
+          "sha256": "9109a5f52d26c383d50b11e4ef1c7929179c6aa467956b480d09b7f6ae603fd8"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F04_service_detection.png",
+          "sha256": "b826c2388dd2379a2c97f11b52fcee8997a385a683af3697e2c0ac8de824d865"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F04_service_detection.pdf",
+          "sha256": "8be4d3b55a2c305041a51fae041412a2e9c6667948f25ed53127da2da8d6e3fb"
+        }
+      ]
+    },
+    {
+      "figure": "F05_scenario_detection_heatmap",
+      "caption": "Scenario-level valid detection outcomes, with static-only scenarios distinguished from live cases without valid detection.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F05_scenario_detection_heatmap.svg",
+          "sha256": "f73144f5ce967ac04e4cc10c3a17c239768896d192becc0ebcfb0d04d4aac0f7"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F05_scenario_detection_heatmap.png",
+          "sha256": "624c9060b8ce4c641daf1ab57dc78b4101eb1245aac2563e91ba929c5fb532b3"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F05_scenario_detection_heatmap.pdf",
+          "sha256": "9e6b9d6f76d88cc34ef55663924bab62a9150467469648c369ff660c1411420c"
+        }
+      ]
+    },
+    {
+      "figure": "F06_unclassified_reasons",
+      "caption": "Reasons for unclassified live observations; these are not equivalent to false negatives.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F06_unclassified_reasons.svg",
+          "sha256": "87cade7ec67d4e633b3387077bd8ae0d6e73d5ff122a944f605fbf03c4355492"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F06_unclassified_reasons.png",
+          "sha256": "c1942fef4bea138fda9dda4ef047596596410c3b6085110d0d36587a8818767e"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F06_unclassified_reasons.pdf",
+          "sha256": "05aaf02ae4f8ea928916cb84cfe9f81e3d6f81c504a3196420b8ce57359ff47c"
+        }
+      ]
+    },
+    {
+      "figure": "F07_combined_coverage",
+      "caption": "Scenario-level detection coverage for individual scanners and their combined union.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F07_combined_coverage.svg",
+          "sha256": "02015abc85d108ef4184ccb6726ca21ded24be5cf447320cca3de8e14b68af1f"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F07_combined_coverage.png",
+          "sha256": "73271aa7e12a2e56849a29777ec47bc924c81d93e43b554d032925ddfe43a703"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F07_combined_coverage.pdf",
+          "sha256": "3808565015bf6bcb97ec8c692d3a0f78a2f4ddf4747bdb148c93b897fe0752be"
+        }
+      ]
+    },
+    {
+      "figure": "F08_risk_matrix",
+      "caption": "Predefined likelihood\u2013impact matrix for all 20 scenarios, including static-only cases; scores are ordinal production-context assessments.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F08_risk_matrix.svg",
+          "sha256": "31885ea1bfe6422029d17f1bacb1dd43550108e9b8a4f39585fa1ed75caaf088"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F08_risk_matrix.png",
+          "sha256": "78ce45fcb3b7cd77bedbde4105a2b9fab4c68486ec5eaba66542d5272a025dea"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F08_risk_matrix.pdf",
+          "sha256": "72b2bf4d86ea1568542b904832f23e6f4c7b2118fd1e18ec96992f5bb2adcbdf"
+        }
+      ]
+    },
+    {
+      "figure": "F09_scenario_risk_ranking",
+      "caption": "Risk ranking across all 20 scenarios; hatched bars denote static-only assessment.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F09_scenario_risk_ranking.svg",
+          "sha256": "74d11a44291da985960c34a35f05386ab71acf6e9b63249997cdc11673b6d9e8"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F09_scenario_risk_ranking.png",
+          "sha256": "dc3a910be45d523bd3e56cb2c679caddf2fe673426afb4ddc4f840f81615ceba"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F09_scenario_risk_ranking.pdf",
+          "sha256": "862c1a2ce1d3cdab195b97a4a367bc46efd913b217becc12a879884b85a7c1b4"
+        }
+      ]
+    },
+    {
+      "figure": "F10_risk_weighted_coverage",
+      "caption": "Risk-weighted detection coverage and uncovered weight under the baseline likelihood\u2013impact model.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F10_risk_weighted_coverage.svg",
+          "sha256": "b25b9d058bfcf75dc25352f9a304fcac04f69c98a0e0c31e6327bd30d8c8c3b9"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F10_risk_weighted_coverage.png",
+          "sha256": "3bf89f0791b0fef1dce2f43007fa6488a74780d5d57fc69aa38347d844013f96"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F10_risk_weighted_coverage.pdf",
+          "sha256": "faee5c408cbb665aa89a29c6e6112b1c6a86fa145cc034837bb45afd4525e493"
+        }
+      ]
+    },
+    {
+      "figure": "F11_service_risk_coverage",
+      "caption": "Service-level risk-weighted detection coverage for individual and combined scanners.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F11_service_risk_coverage.svg",
+          "sha256": "2cfa7d75a5ba49529715d2c8c4cbe4928b4ce7e3d551b73c687dc2cdc4616694"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F11_service_risk_coverage.png",
+          "sha256": "4faa1721810135546f5576e23f9593f7736f5a0fec8a2d69ad5d647b2ceb5106"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F11_service_risk_coverage.pdf",
+          "sha256": "b938dc0479e2cd4747e0c8560e7f234a6ff136180f708ec25602de793eaf7315"
+        }
+      ]
+    },
+    {
+      "figure": "F12_critical_detection",
+      "caption": "Detection coverage among the three live critical-risk scenarios; static-only cases excluded.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F12_critical_detection.svg",
+          "sha256": "0038b80e350d7821730813a8d73e964549109bd8cf3a01ba84bc992fb3c2938b"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F12_critical_detection.png",
+          "sha256": "7b082e954b63ec2fa5e92ae3c51e80c4c6cada6cee0b21bd91bcc6673690690b"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F12_critical_detection.pdf",
+          "sha256": "e791abf8c070cf3863f9253632a1987c1b8e8743b500ec720448aafa73d383d1"
+        }
+      ]
+    },
+    {
+      "figure": "F13_risk_sensitivity",
+      "caption": "Sensitivity of detection coverage to five risk-weighting specifications.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F13_risk_sensitivity.svg",
+          "sha256": "99c334448a4ca1707e76525ef6641b62633af313858e7ab229e66de33a0c70b8"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F13_risk_sensitivity.png",
+          "sha256": "82eeb3c12ba98ac9ff70689f0c3693a2dfc3ceebac7641b956c1a1aaca08d4dc"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F13_risk_sensitivity.pdf",
+          "sha256": "e49f2b70831b04b45edb95a925db59c0dc1ec55b29187bd16f45595c5d7b25c2"
+        }
+      ]
+    },
+    {
+      "figure": "F14_portfolio_comparison",
+      "caption": "Risk-weighted coverage across all seven non-empty scanner portfolios.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\F14_portfolio_comparison.svg",
+          "sha256": "21b0d6319eb78beac50f8268430751e8f9850576eb47daea08e06c1f3259dc5f"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\F14_portfolio_comparison.png",
+          "sha256": "ae1fab8870e00857b8f80c323118325fdf6c0d2ec5ce173844fd81f159420a18"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\F14_portfolio_comparison.pdf",
+          "sha256": "13f2cc9744de25a00047729aeb234cc68e5a0ad8e1b0588720f4e4c25763ec7e"
+        }
+      ]
+    },
+    {
+      "figure": "D01_research_methodology",
+      "caption": "Research workflow from public evidence and scenario design to controlled evaluation and analytical outputs.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\D01_research_methodology.svg",
+          "sha256": "6e4a7d05d3ba5a285d4aa7220ac763de01d7bae607655cf491a043aeddcac6b5"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\D01_research_methodology.png",
+          "sha256": "c2c747437e4b7cad0e32e2021403b3cc0f8267a6496ab2e36e6091023477929b"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\D01_research_methodology.pdf",
+          "sha256": "de3b5bdf010c60298c25949322aa1811cf8d21969997487c33db0323c26c05ee"
+        }
+      ]
+    },
+    {
+      "figure": "D02_system_architecture",
+      "caption": "Logical CMRAF architecture showing AWS evidence acquisition and analytical components. Analysis can be reproduced offline; static fixtures enter the evidence pipeline separately.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\D02_system_architecture.svg",
+          "sha256": "cc3a0653ced9d90ecb4b3ead3c93d759d4d8e727aad9150ba5c46a3174708fbb"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\D02_system_architecture.png",
+          "sha256": "a83e6f8d2f41324136a0ee1a3db759f4062d5386f5ef2a12e1940b147d6cc0b1"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\D02_system_architecture.pdf",
+          "sha256": "e529439b0126fdad59a2e7d669f4bbc12726201403ea2d3dd415513737aeb460"
+        }
+      ]
+    },
+    {
+      "figure": "D03_observation_flow",
+      "caption": "Accounting of planned, live, classified, unclassified and safety-restricted observations. Repetitions are not necessarily independent measurements.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\D03_observation_flow.svg",
+          "sha256": "e405bd90d9a1c856c4642a84fc86aa59618c6b36a079feb657f11a7e747ca5f5"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\D03_observation_flow.png",
+          "sha256": "29600bc5565f8088e46915eb837e73eb7c535e60197d17022f22420301e3700a"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\D03_observation_flow.pdf",
+          "sha256": "b0c4a2dd08b005d97f94874c008768473fdee126e24b8b84a949414e515ab491"
+        }
+      ]
+    },
+    {
+      "figure": "D04_evidence_validation",
+      "caption": "Evidence validation workflow for live observations; non-classifiable findings remain explicit and static-only cases are assessed separately.",
+      "files": [
+        {
+          "path": "results\\final\\academic_figures\\svg\\D04_evidence_validation.svg",
+          "sha256": "ef4966a5d04c8ef79b010513c501b8203a2d3713db2d56752ea5697023399431"
+        },
+        {
+          "path": "results\\final\\academic_figures\\png\\D04_evidence_validation.png",
+          "sha256": "d5d5741edb52b0b9fc1b6577f052462afc5ca6b1c95b2aab33dba72f6b2f0499"
+        },
+        {
+          "path": "results\\final\\academic_figures\\pdf\\D04_evidence_validation.pdf",
+          "sha256": "bee34c9a5150a33f53657b4984b7d99f5cc549faf488b17fe95114740e656633"
+        }
+      ]
+    }
+  ]
+}

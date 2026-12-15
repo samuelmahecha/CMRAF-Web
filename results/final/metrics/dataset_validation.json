@@ -1,0 +1,19 @@
+{
+  "source_sha256": "fe5fdf47b9da949dc65ce7df6dd70b5e6009854df51e09b59dcbd488286a4d46",
+  "checks": {
+    "Total observations": true,
+    "Complete experimental design": true,
+    "Unique observation identifiers": true,
+    "Live observations": true,
+    "Safety exclusions": true,
+    "Balanced live ground truth": true,
+    "Restricted observations not classified": true,
+    "Static assessment references retained": true,
+    "Scanner observation balance": true,
+    "Classification consistency": true
+  },
+  "issues": [],
+  "shared_measurements": {},
+  "ground_truth_harmonisation_verified": true,
+  "ground_truth_harmonisation_sha256": "180b41a927ad72a0492d1e89e9b4b56158e460c9b2d19b7128ec6ddaa4fd133e"
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "model": "BASELINE_LIKELIHOOD_IMPACT",
+    "scanner": "prowler",
+    "detected_weight": 178,
+    "total_weight": 221,
+    "coverage": 0.8054298642533937
+  },
+  {
+    "model": "BASELINE_LIKELIHOOD_IMPACT",
+    "scanner": "scoutsuite",
+    "detected_weight": 125,
+    "total_weight": 221,
+    "coverage": 0.5656108597285068
+  },
+  {
+    "model": "BASELINE_LIKELIHOOD_IMPACT",
+    "scanner": "securityhub",
+    "detected_weight": 83,
+    "total_weight": 221,
+    "coverage": 0.3755656108597285
+  },
+  {
+    "model": "BASELINE_LIKELIHOOD_IMPACT",
+    "scanner": "combined_detection",
+    "detected_weight": 194,
+    "total_weight": 221,
+    "coverage": 0.8778280542986425
+  },
+  {
+    "model": "EQUAL_WEIGHTING",
+    "scanner": "prowler",
+    "detected_weight": 14,
+    "total_weight": 17,
+    "coverage": 0.8235294117647058
+  },
+  {
+    "model": "EQUAL_WEIGHTING",
+    "scanner": "scoutsuite",
+    "detected_weight": 9,
+    "total_weight": 17,
+    "coverage": 0.5294117647058824
+  },
+  {
+    "model": "EQUAL_WEIGHTING",
+    "scanner": "securityhub",
+    "detected_weight": 6,
+    "total_weight": 17,
+    "coverage": 0.35294117647058826
+  },
+  {
+    "model": "EQUAL_WEIGHTING",
+    "scanner": "combined_detection",
+    "detected_weight": 15,
+    "total_weight": 17,
+    "coverage": 0.8823529411764706
+  },
+  {
+    "model": "IMPACT_ONLY",
+    "scanner": "prowler",
+    "detected_weight": 52,
+    "total_weight": 65,
+    "coverage": 0.8
+  },
+  {
+    "model": "IMPACT_ONLY",
+    "scanner": "scoutsuite",
+    "detected_weight": 34,
+    "total_weight": 65,
+    "coverage": 0.5230769230769231
+  },
+  {
+    "model": "IMPACT_ONLY",
+    "scanner": "securityhub",
+    "detected_weight": 24,
+    "total_weight": 65,
+    "coverage": 0.36923076923076925
+  },
+  {
+    "model": "IMPACT_ONLY",
+    "scanner": "combined_detection",
+    "detected_weight": 56,
+    "total_weight": 65,
+    "coverage": 0.8615384615384616
+  },
+  {
+    "model": "LIKELIHOOD_ONLY",
+    "scanner": "prowler",
+    "detected_weight": 46,
+    "total_weight": 56,
+    "coverage": 0.8214285714285714
+  },
+  {
+    "model": "LIKELIHOOD_ONLY",
+    "scanner": "scoutsuite",
+    "detected_weight": 32,
+    "total_weight": 56,
+    "coverage": 0.5714285714285714
+  },
+  {
+    "model": "LIKELIHOOD_ONLY",
+    "scanner": "securityhub",
+    "detected_weight": 20,
+    "total_weight": 56,
+    "coverage": 0.35714285714285715
+  },
+  {
+    "model": "LIKELIHOOD_ONLY",
+    "scanner": "combined_detection",
+    "detected_weight": 50,
+    "total_weight": 56,
+    "coverage": 0.8928571428571429
+  },
+  {
+    "model": "IMPACT_EMPHASIS",
+    "scanner": "prowler",
+    "detected_weight": 720,
+    "total_weight": 907,
+    "coverage": 0.7938257993384785
+  },
+  {
+    "model": "IMPACT_EMPHASIS",
+    "scanner": "scoutsuite",
+    "detected_weight": 509,
+    "total_weight": 907,
+    "coverage": 0.5611907386990077
+  },
+  {
+    "model": "IMPACT_EMPHASIS",
+    "scanner": "securityhub",
+    "detected_weight": 357,
+    "total_weight": 907,
+    "coverage": 0.3936052921719956
+  },
+  {
+    "model": "IMPACT_EMPHASIS",
+    "scanner": "combined_detection",
+    "detected_weight": 784,
+    "total_weight": 907,
+    "coverage": 0.86438809261301
+  }
+]

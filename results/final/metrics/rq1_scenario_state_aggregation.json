@@ -1,0 +1,1430 @@
+[
+  {
+    "scenario_id": "IAM-01",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-01",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_EVALUATED_OUTSIDE_INVENTORY": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-01",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-01",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-01",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_EVALUATED_OUTSIDE_INVENTORY": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-01",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-02",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NO_EQUIVALENT_CHECK_CONFIRMED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-02",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_EVALUATED_OUTSIDE_INVENTORY": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-02",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-02",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NO_EQUIVALENT_CHECK_CONFIRMED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-02",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_EVALUATED_OUTSIDE_INVENTORY": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-02",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-03",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NO_EQUIVALENT_CHECK_CONFIRMED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-03",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_EVALUATED_OUTSIDE_INVENTORY": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-03",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NO_EQUIVALENT_CHECK_CONFIRMED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-03",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NO_EQUIVALENT_CHECK_CONFIRMED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-03",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_EVALUATED_OUTSIDE_INVENTORY": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-03",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NO_EQUIVALENT_CHECK_CONFIRMED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-04",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NO_EQUIVALENT_CHECK_CONFIRMED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-04",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_EVALUATED_OUTSIDE_INVENTORY": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-04",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NO_EQUIVALENT_CHECK_CONFIRMED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-04",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NO_EQUIVALENT_CHECK_CONFIRMED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-04",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_EVALUATED_OUTSIDE_INVENTORY": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-04",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NO_EQUIVALENT_CHECK_CONFIRMED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-06",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-06",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-06",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "STALE": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-06",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-06",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-06",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "STALE": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-07",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-07",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "UNSUPPORTED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-07",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "STALE": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-07",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-07",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "UNSUPPORTED": 3
+    }
+  },
+  {
+    "scenario_id": "IAM-07",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "STALE": 3
+    }
+  },
+  {
+    "scenario_id": "S3-01",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "S3-01",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "UNSUPPORTED": 3
+    }
+  },
+  {
+    "scenario_id": "S3-01",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_ENABLED_IN_CURRENT_STANDARD": 3
+    }
+  },
+  {
+    "scenario_id": "S3-01",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "S3-01",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "UNSUPPORTED": 3
+    }
+  },
+  {
+    "scenario_id": "S3-01",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_ENABLED_IN_CURRENT_STANDARD": 3
+    }
+  },
+  {
+    "scenario_id": "S3-04",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "S3-04",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "S3-04",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "S3-04",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "S3-04",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "S3-04",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "S3-05",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "S3-05",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "S3-05",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "STALE": 3
+    }
+  },
+  {
+    "scenario_id": "S3-05",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "S3-05",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "S3-05",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "STALE": 3
+    }
+  },
+  {
+    "scenario_id": "S3-06",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "S3-06",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "UNSUPPORTED": 3
+    }
+  },
+  {
+    "scenario_id": "S3-06",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "S3-06",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "S3-06",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "UNSUPPORTED": 3
+    }
+  },
+  {
+    "scenario_id": "S3-06",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "S3-07",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "S3-07",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "S3-07",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "S3-07",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "S3-07",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "S3-07",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-01",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-01",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-01",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "WARNING": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-01",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-01",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-01",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "WARNING": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-02",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-02",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-02",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_ENABLED_IN_CURRENT_STANDARD": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-02",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-02",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-02",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_ENABLED_IN_CURRENT_STANDARD": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-03",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-03",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-03",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_EVALUATED": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-03",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-03",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-03",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "WARNING": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-04",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-04",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-04",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_ENABLED_IN_CURRENT_STANDARD": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-04",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-04",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-04",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_ENABLED_IN_CURRENT_STANDARD": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-05",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-05",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-05",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-05",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-05",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-05",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-06",
+    "state": "SECURE",
+    "scanner": "prowler",
+    "expected_label": 0,
+    "majority_prediction": 0,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "PASS": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-06",
+    "state": "SECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "UNSUPPORTED": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-06",
+    "state": "SECURE",
+    "scanner": "securityhub",
+    "expected_label": 0,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_EVALUATED": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-06",
+    "state": "INSECURE",
+    "scanner": "prowler",
+    "expected_label": 1,
+    "majority_prediction": 1,
+    "classified_repetitions": 3,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": true,
+    "status_distribution": {
+      "FAIL": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-06",
+    "state": "INSECURE",
+    "scanner": "scoutsuite",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "UNSUPPORTED": 3
+    }
+  },
+  {
+    "scenario_id": "VPC-06",
+    "state": "INSECURE",
+    "scanner": "securityhub",
+    "expected_label": 1,
+    "majority_prediction": null,
+    "classified_repetitions": 0,
+    "consistent_status": true,
+    "consistent_prediction": true,
+    "majority_correct": null,
+    "status_distribution": {
+      "NOT_EVALUATED": 3
+    }
+  }
+]

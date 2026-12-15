@@ -1,0 +1,50 @@
+[
+  {
+    "scenario_id": "S3-04",
+    "state": "SECURE",
+    "expected_label": 0,
+    "prowler": 0,
+    "scoutsuite": 0,
+    "securityhub": 0
+  },
+  {
+    "scenario_id": "S3-04",
+    "state": "INSECURE",
+    "expected_label": 1,
+    "prowler": 1,
+    "scoutsuite": 1,
+    "securityhub": 1
+  },
+  {
+    "scenario_id": "S3-07",
+    "state": "SECURE",
+    "expected_label": 0,
+    "prowler": 0,
+    "scoutsuite": 0,
+    "securityhub": 0
+  },
+  {
+    "scenario_id": "S3-07",
+    "state": "INSECURE",
+    "expected_label": 1,
+    "prowler": 1,
+    "scoutsuite": 1,
+    "securityhub": 1
+  },
+  {
+    "scenario_id": "VPC-05",
+    "state": "SECURE",
+    "expected_label": 0,
+    "prowler": 0,
+    "scoutsuite": 0,
+    "securityhub": 0
+  },
+  {
+    "scenario_id": "VPC-05",
+    "state": "INSECURE",
+    "expected_label": 1,
+    "prowler": 1,
+    "scoutsuite": 1,
+    "securityhub": 1
+  }
+]

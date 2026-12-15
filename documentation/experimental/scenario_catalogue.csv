@@ -1,0 +1,21 @@
+scenario_id,service,scenario_name,target_resource,security_requirement,insecure_state,secure_state,evidence_basis,status
+IAM-01,IAM,Administrative privileges,aws_iam_role,Least privilege,AdministratorAccess attached,Restricted permissions,IAM-P04;full_admin,DRAFT
+IAM-02,IAM,Wildcard actions,aws_iam_policy,Explicit required actions,Service-wide wildcard actions,Explicit required actions,IAM-P01;wildcard_action,DRAFT
+IAM-03,IAM,Wildcard resources,aws_iam_policy,Resource-level least privilege,Unrestricted resource scope,Specific resource ARN,IAM-P02;wildcard_resource,DRAFT
+IAM-04,IAM,Excessive PassRole permissions,aws_iam_policy,Restricted role delegation,PassRole on all resources,PassRole on designated role,passrole_wildcard,DRAFT
+IAM-05,IAM,Permissive role trust,aws_iam_role,Restricted trusted principals,Overly broad trusted principal,Specific trusted principal,public_principal;cross_account_no_externalid,DRAFT
+IAM-06,IAM,Weak password length,aws_iam_account_password_policy,Minimum 14 character password,Minimum length 8,Minimum length 14,Security control requirement,DRAFT
+IAM-07,IAM,Password reuse permitted,aws_iam_account_password_policy,Prevent reuse of previous 24 passwords,Reuse prevention disabled,Reuse prevention set to 24,Security control requirement,DRAFT
+S3-01,S3,Public access protection disabled,aws_s3_bucket_public_access_block,All bucket BPA flags enabled,All bucket BPA flags disabled,All bucket BPA flags enabled,S3-P02,DRAFT
+S3-02,S3,Public read policy,aws_s3_bucket_policy,No public read permission,Public read permitted by policy,Restricted read principal,Storage access control requirement,DRAFT
+S3-03,S3,Public write policy,aws_s3_bucket_policy,No public write permission,Public write permitted by policy,Restricted write principal,Storage access control requirement,DRAFT
+S3-04,S3,Insecure transport permitted,aws_s3_bucket_policy,Enforce encrypted transport,HTTPS not enforced,Explicit denial of insecure transport,Transport security requirement,DRAFT
+S3-05,S3,Versioning disabled,aws_s3_bucket_versioning,Required object versioning,Versioning not enabled,Versioning enabled,Data resilience requirement,DRAFT
+S3-06,S3,Required KMS encryption absent,aws_s3_bucket_server_side_encryption_configuration,Required KMS encryption,SSE-S3,SSE-KMS,Encryption governance requirement,DRAFT
+S3-07,S3,Access logging disabled,aws_s3_bucket_logging,Required server access logging,Logging disabled,Logging enabled,Auditability requirement,DRAFT
+VPC-01,VPC,Unrestricted SSH ingress,aws_security_group,Restrict SSH ingress,TCP 22 from 0.0.0.0/0,TCP 22 from restricted source,VPC-P01,DRAFT
+VPC-02,VPC,Unrestricted RDP ingress,aws_security_group,Restrict RDP ingress,TCP 3389 from 0.0.0.0/0,TCP 3389 from restricted source,VPC-P01,DRAFT
+VPC-03,VPC,Unrestricted all-protocol ingress,aws_security_group,Restrict protocols and sources,All protocols from 0.0.0.0/0,Restricted protocol and source,VPC-P01;VPC-P03,DRAFT
+VPC-04,VPC,Default security group rules,aws_default_security_group,Default group denies all traffic,Default ingress and egress rules,No ingress or egress rules,Network isolation requirement,DRAFT
+VPC-05,VPC,Unrestricted database ingress,aws_security_group,Restrict database ingress,TCP 3306 from 0.0.0.0/0,TCP 3306 from restricted source,VPC-P01,DRAFT
+VPC-06,VPC,VPC Flow Logs disabled,aws_flow_log,Required network flow logging,Flow logging disabled,Flow logging enabled,Network auditability requirement,DRAFT

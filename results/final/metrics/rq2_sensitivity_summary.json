@@ -1,0 +1,43 @@
+{
+  "weighting_models": [
+    "BASELINE_LIKELIHOOD_IMPACT",
+    "EQUAL_WEIGHTING",
+    "IMPACT_ONLY",
+    "LIKELIHOOD_ONLY",
+    "IMPACT_EMPHASIS"
+  ],
+  "individual_scanner_rankings": {
+    "BASELINE_LIKELIHOOD_IMPACT": [
+      "prowler",
+      "scoutsuite",
+      "securityhub"
+    ],
+    "EQUAL_WEIGHTING": [
+      "prowler",
+      "scoutsuite",
+      "securityhub"
+    ],
+    "IMPACT_ONLY": [
+      "prowler",
+      "scoutsuite",
+      "securityhub"
+    ],
+    "LIKELIHOOD_ONLY": [
+      "prowler",
+      "scoutsuite",
+      "securityhub"
+    ],
+    "IMPACT_EMPHASIS": [
+      "prowler",
+      "scoutsuite",
+      "securityhub"
+    ]
+  },
+  "ranking_stable": true,
+  "supplementary_scope_exclusions": [
+    "IAM-01",
+    "VPC-05"
+  ],
+  "original_risk_model_modified": false,
+  "primary_results_modified": false
+}

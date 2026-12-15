@@ -1,0 +1,86 @@
+[
+  {
+    "scanner": "prowler",
+    "scenarios": 17,
+    "detected_scenarios": 14,
+    "total_risk_weight": 221,
+    "detected_risk_weight": 178,
+    "uncovered_risk_weight": 43,
+    "risk_weighted_detection_coverage": 0.8054298642533937,
+    "uncovered_risk_weight_fraction": 0.19457013574660634,
+    "critical_scenarios": 3,
+    "critical_detected": 3,
+    "critical_detection_coverage": 1.0,
+    "uncovered_scenarios": [
+      "IAM-02",
+      "IAM-03",
+      "IAM-04"
+    ]
+  },
+  {
+    "scanner": "scoutsuite",
+    "scenarios": 17,
+    "detected_scenarios": 9,
+    "total_risk_weight": 221,
+    "detected_risk_weight": 125,
+    "uncovered_risk_weight": 96,
+    "risk_weighted_detection_coverage": 0.5656108597285068,
+    "uncovered_risk_weight_fraction": 0.4343891402714932,
+    "critical_scenarios": 3,
+    "critical_detected": 2,
+    "critical_detection_coverage": 0.6666666666666666,
+    "uncovered_scenarios": [
+      "IAM-01",
+      "IAM-02",
+      "IAM-03",
+      "IAM-04",
+      "IAM-07",
+      "S3-01",
+      "S3-06",
+      "VPC-06"
+    ]
+  },
+  {
+    "scanner": "securityhub",
+    "scenarios": 17,
+    "detected_scenarios": 6,
+    "total_risk_weight": 221,
+    "detected_risk_weight": 83,
+    "uncovered_risk_weight": 138,
+    "risk_weighted_detection_coverage": 0.3755656108597285,
+    "uncovered_risk_weight_fraction": 0.6244343891402715,
+    "critical_scenarios": 3,
+    "critical_detected": 2,
+    "critical_detection_coverage": 0.6666666666666666,
+    "uncovered_scenarios": [
+      "IAM-03",
+      "IAM-04",
+      "IAM-06",
+      "IAM-07",
+      "S3-01",
+      "S3-05",
+      "VPC-01",
+      "VPC-02",
+      "VPC-03",
+      "VPC-04",
+      "VPC-06"
+    ]
+  },
+  {
+    "scanner": "combined",
+    "scenarios": 17,
+    "detected_scenarios": 15,
+    "total_risk_weight": 221,
+    "detected_risk_weight": 194,
+    "uncovered_risk_weight": 27,
+    "risk_weighted_detection_coverage": 0.8778280542986425,
+    "uncovered_risk_weight_fraction": 0.12217194570135746,
+    "critical_scenarios": 3,
+    "critical_detected": 3,
+    "critical_detection_coverage": 1.0,
+    "uncovered_scenarios": [
+      "IAM-03",
+      "IAM-04"
+    ]
+  }
+]
